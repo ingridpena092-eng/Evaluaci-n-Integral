@@ -1,0 +1,609 @@
+
+/* =================================
+   ESTILOS GENERALES - GLOW UP
+================================= */
+
+:root {
+    --rosa-principal: #d96b91;
+    --rosa-oscuro: #a83f68;
+    --rosa-claro: #fff0f5;
+    --rosa-suave: #fce1eb;
+    --blanco: #ffffff;
+    --texto: #4b3540;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fffafb;
+    color: var(--texto);
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* =================================
+   BARRA DE NAVEGACIÓN
+================================= */
+
+.navbar {
+    background-color: var(--blanco);
+    box-shadow: 0 3px 12px rgba(150, 70, 100, 0.10);
+}
+
+.navbar-brand {
+    color: var(--rosa-oscuro) !important;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: var(--texto) !important;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--rosa-principal) !important;
+}
+
+/* =================================
+   TÍTULOS Y TEXTOS
+================================= */
+
+h1, h2, h3, h4, h5 {
+    color: var(--rosa-oscuro);
+    font-weight: 700;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+p {
+    color: #66515b;
+}
+
+/* =================================
+   BOTONES
+================================= */
+
+.btn-primary {
+    background-color: var(--rosa-principal);
+    border-color: var(--rosa-principal);
+    color: var(--blanco);
+}
+
+.btn-primary:hover {
+    background-color: var(--rosa-oscuro);
+    border-color: var(--rosa-oscuro);
+}
+
+.btn-outline-primary {
+    color: var(--rosa-oscuro);
+    border-color: var(--rosa-principal);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--rosa-principal);
+    border-color: var(--rosa-principal);
+    color: var(--blanco);
+}
+
+/* =================================
+   IMÁGENES
+================================= */
+
+img {
+    max-width: 100%;
+}
+
+.carousel img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+
+.card-img-top {
+    height: 230px;
+    object-fit: cover;
+}
+
+.img-fluid {
+    border-radius: 12px;
+}
+
+/* =================================
+   TARJETAS
+================================= */
+
+.card {
+    border: 1px solid #f5d5e1;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(150, 70, 100, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(150, 70, 100, 0.15);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* =================================
+   SECCIONES
+================================= */
+
+section {
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.bg-light {
+    background-color: var(--rosa-claro) !important;
+}
+
+.container {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+/* =================================
+   NOSOTROS Y BLOG
+================================= */
+
+.list-group-item {
+    border-color: #f3d2df;
+    color: var(--texto);
+}
+
+.list-group-item:hover {
+    background-color: var(--rosa-claro);
+    color: var(--rosa-oscuro);
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--rosa-suave);
+    color: var(--rosa-oscuro);
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.2rem rgba(217, 107, 145, 0.2);
+}
+
+/* =================================
+   TIENDA Y PRODUCTOS
+================================= */
+
+.card .text-success {
+    color: var(--rosa-oscuro) !important;
+    font-weight: bold;
+}
+
+/* =================================
+   FORMULARIO DE CONTACTO
+================================= */
+
+.form-control,
+.form-select {
+    border: 1px solid #e9bdce;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--rosa-principal);
+    box-shadow: 0 0 0 0.2rem rgba(217, 107, 145, 0.15);
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--rosa-oscuro);
+}
+
+/* =================================
+   NOTICIAS Y ALERTAS
+================================= */
+
+.nav-tabs .nav-link {
+    color: var(--rosa-oscuro) !important;
+}
+
+.nav-tabs .nav-link.active {
+    background-color: var(--rosa-suave);
+    border-color: #f3d2df;
+}
+
+/* =================================
+   PIE DE PÁGINA
+================================= */
+
+footer {
+    background-color: #542b3d;
+    color: var(--blanco);
+    padding: 25px 15px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer p,
+footer a,
+footer i {
+    color: var(--blanco);
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ffc4d9;
+}
+
+/* =================================
+   DISEÑO RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+    .carousel img {
+        height: 250px;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* =================================
+   CORRECCIONES DE DISTRIBUCIÓN
+   BLOG GLOW UP
+================================= */
+
+/* Evitar espacios innecesarios en las secciones */
+section {
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+/* Mantener las columnas alineadas */
+main .row {
+    align-items: flex-start;
+}
+
+/* Barra lateral */
+main aside > div {
+    background-color: #fff0f5;
+    padding: 20px !important;
+    border-radius: 12px;
+}
+
+/* Columna de artículos */
+main section.col-lg-9 {
+    padding: 0;
+    min-width: 0;
+}
+
+/* Tarjetas del blog */
+main article.card {
+    height: auto;
+    margin-bottom: 20px !important;
+    transform: none;
+}
+
+/* Imágenes de los artículos */
+main article.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Evitar que las tarjetas se desborden */
+main article.card .row {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* Bloque de nuestro equipo */
+main > section {
+    margin-top: 25px !important;
+    padding: 25px !important;
+    background-color: #fff0f5;
+    border-radius: 12px;
+}
+
+/* Pie de página a todo el ancho */
+footer {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 25px 15px;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 768px) {
+    main aside,
+    main section.col-lg-9 {
+        width: 100%;
+    }
+
+    main article.card img {
+        height: 220px;
+    }
+
+    main article.card .card-body {
+        padding: 15px;
+    }
+}
+
+/* =================================
+   DISEÑO RESPONSIVO PARA CELULARES
+================================= */
+
+@media (max-width: 768px) {
+
+    /* Evitar desbordamientos */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Encabezados */
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    header p {
+        font-size: 0.95rem;
+        padding: 0 10px;
+    }
+
+    /* Contenido principal */
+    main.container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    /* Tarjetas y secciones */
+    main section > div {
+        padding: 20px !important;
+    }
+
+    /* Formulario */
+    #formContacto input,
+    #formContacto select,
+    #formContacto textarea {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    #formContacto textarea {
+        min-height: 120px;
+    }
+
+    /* Botones del formulario */
+    #formContacto button {
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    /* Tabla de horarios */
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    .table-responsive table {
+        min-width: 400px;
+        font-size: 13px;
+    }
+
+    /* Imagen */
+    main img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* Redes sociales */
+    main .btn {
+        margin-bottom: 8px;
+    }
+
+    /* Pie de página */
+    footer {
+        padding: 20px 10px;
+        font-size: 13px;
+    }
+}
+
+/* CELULARES PEQUEÑOS */
+@media (max-width: 480px) {
+
+    header {
+        padding-top: 30px !important;
+        padding-bottom: 25px !important;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    h2 {
+        font-size: 1.2rem !important;
+    }
+
+    .navbar-brand {
+        font-size: 1rem;
+    }
+
+    main section > div {
+        padding: 15px !important;
+    }
+
+    .form-label {
+        font-size: 14px;
+    }
+}
+
+/* =================================
+   AJUSTES FINALES RESPONSIVOS
+   GLOW UP
+================================= */
+
+/* BLOG: estilos exclusivos */
+body.pagina-blog main aside > div {
+    background-color: #fff0f5;
+    padding: 20px !important;
+    border-radius: 12px;
+}
+
+body.pagina-blog main article.card {
+    height: auto;
+    margin-bottom: 20px;
+}
+
+body.pagina-blog main article.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+/* IMÁGENES RESPONSIVAS */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.carousel img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+
+.card-img-top {
+    height: 230px;
+    object-fit: cover;
+}
+
+/* CELULARES Y TABLETS */
+@media (max-width: 768px) {
+
+    .carousel img {
+        height: 250px;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    header p {
+        font-size: 0.95rem;
+    }
+
+    main.container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    #formContacto input,
+    #formContacto select,
+    #formContacto textarea {
+        font-size: 16px;
+    }
+
+    #formContacto textarea {
+        min-height: 120px;
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    .table-responsive table {
+        min-width: 400px;
+        font-size: 13px;
+    }
+
+    main img {
+        max-width: 100%;
+    }
+
+    footer {
+        padding: 20px 10px;
+        font-size: 13px;
+    }
+
+    body.pagina-blog main article.card img {
+        height: 220px;
+    }
+}
+
+/* CELULARES PEQUEÑOS */
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    .navbar-brand {
+        font-size: 1rem;
+    }
+
+    #formContacto button {
+        margin-top: 6px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+}
+
+/* BOTONES PERSONALIZADOS GLOW UP */
+.btn-rosa {
+    background-color: #d96b91;
+    border: 1px solid #d96b91;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+.btn-rosa:hover {
+    background-color: #a83f68;
+    border-color: #a83f68;
+    color: #ffffff;
+}
+
+.btn-outline-rosa {
+    background-color: transparent;
+    border: 1px solid #d96b91;
+    color: #a83f68;
+    border-radius: 8px;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+.btn-outline-rosa:hover {
+    background-color: #d96b91;
+    color: #ffffff;
+}

@@ -1,0 +1,516 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tienda | GLOW UP</title>
+
+    <link rel="icon" href="imagenes/favicon.png" type="image/png">
+
+    <!-- Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                <img src="imagenes/favicon.png" alt="Logo de GLOW UP"
+                     width="40" height="40" class="me-2">
+                GLOW UP
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false"
+                aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- ENCABEZADO -->
+    <header class="container text-center py-5">
+        <h1 class="fw-bold">Nuestra tienda</h1>
+        <p class="lead">Descubre productos especiales para cuidar y realzar tu belleza.</p>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container pb-5">
+
+        <h2 class="text-center mb-4">Nuestros productos</h2>
+
+        <!-- TABS -->
+        <ul class="nav nav-tabs justify-content-center mb-4"
+            id="categoriasTienda" role="tablist">
+
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="todos-tab"
+                    data-bs-toggle="tab" data-bs-target="#todos"
+                    type="button" role="tab">
+                    Todos
+                </button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="facial-tab"
+                    data-bs-toggle="tab" data-bs-target="#facial"
+                    type="button" role="tab">
+                    Cuidado facial
+                </button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="maquillaje-tab"
+                    data-bs-toggle="tab" data-bs-target="#maquillaje"
+                    type="button" role="tab">
+                    Maquillaje
+                </button>
+            </li>
+
+        </ul>
+
+        <!-- CONTENIDO DE LAS PESTAÑAS -->
+        <div class="tab-content" id="contenidoCategorias">
+
+            <!-- TODOS LOS PRODUCTOS -->
+            <div class="tab-pane fade show active" id="todos"
+                role="tabpanel" aria-labelledby="todos-tab">
+
+                <div class="row g-4">
+
+                    <!-- PRODUCTO 1 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="imagenes/serum facial1.png"
+                                class="card-img-top"
+                                alt="Sérum facial para el cuidado de la piel">
+
+                            <div class="card-body text-center">
+                                <span class="badge text-bg-light">Cuidado facial</span>
+                                <h3 class="card-title h5 mt-2">Sérum facial</h3>
+                                <p class="card-text">Ayuda a hidratar y aportar luminosidad a la piel.</p>
+                                <p class="fw-bold">S/ 39.90</p>
+
+                                <button class="btn btn-outline-primary btn-sm mb-2"
+                                    data-bs-toggle="popover"
+                                    data-bs-title="Sérum facial"
+                                    data-bs-content="Producto para complementar tu rutina de cuidado facial.">
+                                    <i class="bi bi-info-circle"></i> Detalles
+                                </button>
+
+                                <button class="btn btn-primary btn-sm mb-2"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto"
+                                    data-producto="Sérum facial"
+                                    data-precio="S/ 39.90">
+                                    Ver producto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PRODUCTO 2 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="imagenes/hidratante2.png"
+                                class="card-img-top"
+                                alt="Crema hidratante de belleza">
+
+                            <div class="card-body text-center">
+                                <span class="badge text-bg-light">Hidratación</span>
+                                <h3 class="card-title h5 mt-2">Crema hidratante</h3>
+                                <p class="card-text">Ideal para mantener la piel suave y humectada.</p>
+                                <p class="fw-bold">S/ 45.90</p>
+
+                                <button class="btn btn-outline-primary btn-sm mb-2"
+                                    data-bs-toggle="popover"
+                                    data-bs-title="Crema hidratante"
+                                    data-bs-content="Un producto para acompañar tu rutina diaria de hidratación.">
+                                    <i class="bi bi-info-circle"></i> Detalles
+                                </button>
+
+                                <button class="btn btn-primary btn-sm mb-2"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto"
+                                    data-producto="Crema hidratante"
+                                    data-precio="S/ 45.90">
+                                    Ver producto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PRODUCTO 3 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="imagenes/sets3.png"
+                                class="card-img-top"
+                                alt="Set de maquillaje">
+
+                            <div class="card-body text-center">
+                                <span class="badge text-bg-light">Maquillaje</span>
+                                <h3 class="card-title h5 mt-2">Set de belleza</h3>
+                                <p class="card-text">Complementa tu rutina con un toque de color y estilo.</p>
+                                <p class="fw-bold">S/ 59.90</p>
+
+                                <button class="btn btn-outline-primary btn-sm mb-2"
+                                    data-bs-toggle="popover"
+                                    data-bs-title="Set de belleza"
+                                    data-bs-content="Una opción para complementar tu estilo y maquillaje.">
+                                    <i class="bi bi-info-circle"></i> Detalles
+                                </button>
+
+                                <button class="btn btn-primary btn-sm mb-2"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto"
+                                    data-producto="Set de belleza"
+                                    data-precio="S/ 59.90">
+                                    Ver producto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PRODUCTO 4 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="imagenes/solar4.png"
+                                class="card-img-top"
+                                alt="Protector solar facial">
+
+                            <div class="card-body text-center">
+                                <span class="badge text-bg-light">Protección solar</span>
+                                <h3 class="card-title h5 mt-2">Protector solar</h3>
+                                <p class="card-text">Ayuda a proteger la piel de los rayos solares.</p>
+                                <p class="fw-bold">S/ 35.90</p>
+
+                                <button class="btn btn-outline-primary btn-sm mb-2"
+                                    data-bs-toggle="popover"
+                                    data-bs-title="Protector solar"
+                                    data-bs-content="Un producto para incluir en tu rutina de protección diaria.">
+                                    <i class="bi bi-info-circle"></i> Detalles
+                                </button>
+
+                                <button class="btn btn-primary btn-sm mb-2"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto"
+                                    data-producto="Protector solar"
+                                    data-precio="S/ 35.90">
+                                    Ver producto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PRODUCTO 5 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="imagenes/labial5.png"
+                                class="card-img-top"
+                                alt="Labial de maquillaje">
+
+                            <div class="card-body text-center">
+                                <span class="badge text-bg-light">Maquillaje</span>
+                                <h3 class="card-title h5 mt-2">Labial</h3>
+                                <p class="card-text">Dale color a tus labios con un acabado elegante.</p>
+                                <p class="fw-bold">S/ 24.90</p>
+
+                                <button class="btn btn-outline-primary btn-sm mb-2"
+                                    data-bs-toggle="popover"
+                                    data-bs-title="Labial"
+                                    data-bs-content="Un toque de color para complementar tu maquillaje.">
+                                    <i class="bi bi-info-circle"></i> Detalles
+                                </button>
+
+                                <button class="btn btn-primary btn-sm mb-2"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto"
+                                    data-producto="Labial"
+                                    data-precio="S/ 24.90">
+                                    Ver producto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PRODUCTO 6 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="imagenes/micelar6.png"
+                                class="card-img-top"
+                                alt="Agua micelar para limpieza facial">
+
+                            <div class="card-body text-center">
+                                <span class="badge text-bg-light">Limpieza facial</span>
+                                <h3 class="card-title h5 mt-2">Agua micelar</h3>
+                                <p class="card-text">Limpia suavemente y ayuda a retirar el maquillaje.</p>
+                                <p class="fw-bold">S/ 29.90</p>
+
+                                <button class="btn btn-outline-primary btn-sm mb-2"
+                                    data-bs-toggle="popover"
+                                    data-bs-title="Agua micelar"
+                                    data-bs-content="Una opción para la limpieza de tu rostro.">
+                                    <i class="bi bi-info-circle"></i> Detalles
+                                </button>
+
+                                <button class="btn btn-primary btn-sm mb-2"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto"
+                                    data-producto="Agua micelar"
+                                    data-precio="S/ 29.90">
+                                    Ver producto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CATEGORÍA CUIDADO FACIAL -->
+            <div class="tab-pane fade" id="facial"
+                role="tabpanel" aria-labelledby="facial-tab">
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="imagenes/serum facial1.png" class="card-img-top" alt="Sérum facial">
+                            <div class="card-body text-center">
+                                <h3 class="h5">Sérum facial</h3>
+                                <p>Hidratación y luminosidad.</p>
+                                <p class="fw-bold">S/ 39.90</p>
+                                <button class="btn btn-primary btn-sm"
+                                    data-bs-toggle="modal" data-bs-target="#modalProducto"
+                                    data-producto="Sérum facial" data-precio="S/ 39.90">
+                                    Ver producto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="imagenes/hidratante2.png" class="card-img-top" alt="Crema hidratante">
+                            <div class="card-body text-center">
+                                <h3 class="h5">Crema hidratante</h3>
+                                <p>Suavidad e hidratación.</p>
+                                <p class="fw-bold">S/ 45.90</p>
+                                <button class="btn btn-primary btn-sm"
+                                    data-bs-toggle="modal" data-bs-target="#modalProducto"
+                                    data-producto="Crema hidratante" data-precio="S/ 45.90">
+                                    Ver producto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="imagenes/solar4.png" class="card-img-top" alt="Protector solar">
+                            <div class="card-body text-center">
+                                <h3 class="h5">Protector solar</h3>
+                                <p>Protección para tu piel.</p>
+                                <p class="fw-bold">S/ 35.90</p>
+                                <button class="btn btn-primary btn-sm"
+                                    data-bs-toggle="modal" data-bs-target="#modalProducto"
+                                    data-producto="Protector solar" data-precio="S/ 35.90">
+                                    Ver producto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="imagenes/micelar6.png" class="card-img-top" alt="Agua micelar">
+                            <div class="card-body text-center">
+                                <h3 class="h5">Agua micelar</h3>
+                                <p>Limpieza facial suave.</p>
+                                <p class="fw-bold">S/ 29.90</p>
+                                <button class="btn btn-primary btn-sm"
+                                    data-bs-toggle="modal" data-bs-target="#modalProducto"
+                                    data-producto="Agua micelar" data-precio="S/ 29.90">
+                                    Ver producto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CATEGORÍA MAQUILLAJE -->
+            <div class="tab-pane fade" id="maquillaje"
+                role="tabpanel" aria-labelledby="maquillaje-tab">
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="imagenes/sets3.png" class="card-img-top" alt="Set de belleza">
+                            <div class="card-body text-center">
+                                <h3 class="h5">Set de belleza</h3>
+                                <p>Color y estilo para tu rutina.</p>
+                                <p class="fw-bold">S/ 59.90</p>
+                                <button class="btn btn-primary btn-sm"
+                                    data-bs-toggle="modal" data-bs-target="#modalProducto"
+                                    data-producto="Set de belleza" data-precio="S/ 59.90">
+                                    Ver producto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="imagenes/labial5.png" class="card-img-top" alt="Labial">
+                            <div class="card-body text-center">
+                                <h3 class="h5">Labial</h3>
+                                <p>Color para tus labios.</p>
+                                <p class="fw-bold">S/ 24.90</p>
+                                <button class="btn btn-primary btn-sm"
+                                    data-bs-toggle="modal" data-bs-target="#modalProducto"
+                                    data-producto="Labial" data-precio="S/ 24.90">
+                                    Ver producto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- TOOLTIP -->
+        <div class="text-center mt-5">
+            <p>
+                <i class="bi bi-stars"></i>
+                ¿Necesitas ayuda para elegir?
+            </p>
+
+            <a href="contacto.html"
+                class="btn btn-outline-primary"
+                data-bs-toggle="tooltip"
+                data-bs-placement="top"
+                title="Escríbenos para recibir información sobre nuestros productos">
+                <i class="bi bi-chat-dots"></i> Contáctanos
+            </a>
+        </div>
+
+    </main>
+
+    <!-- MODAL DE PRODUCTO -->
+    <div class="modal fade" id="modalProducto" tabindex="-1"
+        aria-labelledby="tituloModal" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloModal">
+                        Información del producto
+                    </h2>
+
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Cerrar">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+                    <i class="bi bi-bag-heart fs-1"></i>
+
+                    <h3 class="h5 mt-3" id="nombreProducto">
+                        Producto GLOW UP
+                    </h3>
+
+                    <p id="precioProducto" class="fw-bold">
+                        Consulta el precio
+                    </p>
+
+                    <p>
+                        Gracias por tu interés en nuestros productos.
+                        Para realizar consultas, visita nuestra página de contacto.
+                    </p>
+                </div>
+
+                <div class="modal-footer">
+                    <a href="contacto.html" class="btn btn-primary">
+                        Consultar producto
+                    </a>
+
+                    <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                        Cerrar
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="text-center py-4">
+        <p class="mb-1">&copy; 2026 GLOW UP. Todos los derechos reservados.</p>
+        <p class="mb-0">Belleza, cuidado y confianza.</p>
+    </footer>
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- ACTIVAR TOOLTIPS Y POPOVERS -->
+    <script>
+        const elementosTooltip = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+
+        elementosTooltip.forEach(function (elemento) {
+            new bootstrap.Tooltip(elemento);
+        });
+
+        const elementosPopover = document.querySelectorAll('[data-bs-toggle="popover"]');
+
+        elementosPopover.forEach(function (elemento) {
+            new bootstrap.Popover(elemento);
+        });
+
+        // Mostrar el nombre y precio del producto en el modal
+        const modalProducto = document.getElementById('modalProducto');
+
+        modalProducto.addEventListener('show.bs.modal', function (evento) {
+            const boton = evento.relatedTarget;
+
+            const nombre = boton.getAttribute('data-producto');
+            const precio = boton.getAttribute('data-precio');
+
+            document.getElementById('nombreProducto').textContent = nombre;
+            document.getElementById('precioProducto').textContent = precio;
+        });
+    </script>
+
+</body>
+</html>
